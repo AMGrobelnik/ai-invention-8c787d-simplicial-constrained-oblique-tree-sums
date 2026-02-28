@@ -1,0 +1,3942 @@
+{
+  "metadata": {
+    "total_examples": 240
+  },
+  "datasets": [
+    {
+      "dataset": "friedman1",
+      "examples": [
+        {
+          "input": "[0.37454, 0.950714, 0.731994, 0.598658, 0.156019, 0.155995, 0.058084, 0.866176, 0.601115, 0.708073]",
+          "output": "16.047787",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.020584, 0.96991, 0.832443, 0.212339, 0.181825, 0.183405, 0.304242, 0.524756, 0.431945, 0.291229]",
+          "output": "6.341158",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.611853, 0.139494, 0.292145, 0.366362, 0.45607, 0.785176, 0.199674, 0.514234, 0.592415, 0.04645]",
+          "output": "11.339396",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.607545, 0.170524, 0.065052, 0.948886, 0.965632, 0.808397, 0.304614, 0.097672, 0.684233, 0.440152]",
+          "output": "22.643601",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.122038, 0.495177, 0.034389, 0.90932, 0.25878, 0.662522, 0.311711, 0.520068, 0.54671, 0.184854]",
+          "output": "18.203268",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.969585, 0.775133, 0.939499, 0.894827, 0.5979, 0.921874, 0.088493, 0.195983, 0.045227, 0.32533]",
+          "output": "22.326143",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.388677, 0.271349, 0.828738, 0.356753, 0.280935, 0.542696, 0.140924, 0.802197, 0.074551, 0.986887]",
+          "output": "9.397025",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.772245, 0.198716, 0.005522, 0.815461, 0.706857, 0.729007, 0.77127, 0.074045, 0.358466, 0.115869]",
+          "output": "21.089689",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.863103, 0.623298, 0.330898, 0.063558, 0.310982, 0.325183, 0.729606, 0.637557, 0.887213, 0.472215]",
+          "output": "12.747065",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.119594, 0.713245, 0.760785, 0.561277, 0.770967, 0.493796, 0.522733, 0.427541, 0.025419, 0.107891]",
+          "output": "14.569795",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.031429, 0.63641, 0.314356, 0.508571, 0.907566, 0.249292, 0.410383, 0.755551, 0.228798, 0.07698]",
+          "output": "9.248312",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.289751, 0.161221, 0.929698, 0.80812, 0.633404, 0.871461, 0.803672, 0.18657, 0.892559, 0.539342]",
+          "output": "17.932879",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.80744, 0.896091, 0.318003, 0.110052, 0.227935, 0.427108, 0.818015, 0.860731, 0.006952, 0.510747]",
+          "output": "10.378408",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.417411, 0.222108, 0.119865, 0.337615, 0.94291, 0.323203, 0.518791, 0.703019, 0.36363, 0.971782]",
+          "output": "13.425439",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.962447, 0.251782, 0.497249, 0.300878, 0.28484, 0.036887, 0.609564, 0.502679, 0.051479, 0.278646]",
+          "output": "10.319616",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.908266, 0.239562, 0.144895, 0.489453, 0.98565, 0.242055, 0.672136, 0.76162, 0.237638, 0.728216]",
+          "output": "17.005537",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.367783, 0.632306, 0.63353, 0.535775, 0.09029, 0.835302, 0.32078, 0.186519, 0.040775, 0.590893]",
+          "output": "13.662001",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.677564, 0.016588, 0.512093, 0.226496, 0.645173, 0.174366, 0.690938, 0.386735, 0.93673, 0.137521]",
+          "output": "5.920085",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.341066, 0.113474, 0.924694, 0.877339, 0.257942, 0.659984, 0.817222, 0.555201, 0.529651, 0.241852]",
+          "output": "13.5933",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.093103, 0.897216, 0.900418, 0.633101, 0.33903, 0.34921, 0.725956, 0.89711, 0.887086, 0.779876]",
+          "output": "12.532034",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.642032, 0.08414, 0.161629, 0.898554, 0.606429, 0.009197, 0.101472, 0.663502, 0.005062, 0.160808]",
+          "output": "15.660775",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.548734, 0.691895, 0.651961, 0.224269, 0.712179, 0.237249, 0.3254, 0.746491, 0.649633, 0.849223]",
+          "output": "17.228355",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.657613, 0.568309, 0.093675, 0.367716, 0.265202, 0.24399, 0.973011, 0.393098, 0.892047, 0.631139]",
+          "output": "17.269",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.794811, 0.502637, 0.576904, 0.492518, 0.195243, 0.722452, 0.280772, 0.024316, 0.645472, 0.177111]",
+          "output": "14.022249",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.940459, 0.953929, 0.914864, 0.370159, 0.015457, 0.928319, 0.428184, 0.966655, 0.96362, 0.853009]",
+          "output": "10.151161",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.294449, 0.385098, 0.851137, 0.316922, 0.169493, 0.556801, 0.936155, 0.69603, 0.570061, 0.097176]",
+          "output": "9.697336",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.615007, 0.990054, 0.140084, 0.51833, 0.877373, 0.740769, 0.697016, 0.702484, 0.359491, 0.293592]",
+          "output": "18.884626",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.809361, 0.810113, 0.867072, 0.913241, 0.511342, 0.501516, 0.798295, 0.649964, 0.701967, 0.795793]",
+          "output": "23.157388",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.890005, 0.337995, 0.375583, 0.093982, 0.57828, 0.035942, 0.465598, 0.542645, 0.286541, 0.590833]",
+          "output": "12.015117",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.0305, 0.037348, 0.822601, 0.360191, 0.127061, 0.522243, 0.769994, 0.215821, 0.62289, 0.085347]",
+          "output": "7.050624",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.051682, 0.531355, 0.540635, 0.63743, 0.726091, 0.975852, 0.5163, 0.322956, 0.795186, 0.270832]",
+          "output": "12.748389",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.438971, 0.078456, 0.025351, 0.962648, 0.83598, 0.695974, 0.408953, 0.173294, 0.156437, 0.250243]",
+          "output": "20.518646",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.549227, 0.714596, 0.660197, 0.279934, 0.954865, 0.737897, 0.554354, 0.611721, 0.4196, 0.247731]",
+          "output": "17.252903",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.355973, 0.757846, 0.014393, 0.116073, 0.046003, 0.040729, 0.855461, 0.703658, 0.474174, 0.097834]",
+          "output": "12.49687",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.491616, 0.473472, 0.173202, 0.433852, 0.398505, 0.61585, 0.635094, 0.045304, 0.374613, 0.62586]",
+          "output": "17.718396",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.503136, 0.85649, 0.658694, 0.162934, 0.070569, 0.642419, 0.026511, 0.585776, 0.94023, 0.575474]",
+          "output": "12.310587",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.38817, 0.643288, 0.458253, 0.545617, 0.941465, 0.386103, 0.961191, 0.905351, 0.195791, 0.069361]",
+          "output": "17.276792",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.100778, 0.018222, 0.094443, 0.683007, 0.071189, 0.318976, 0.844875, 0.023272, 0.814468, 0.281855]",
+          "output": "10.509107",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.118165, 0.696737, 0.628943, 0.877472, 0.735071, 0.803481, 0.282035, 0.17744, 0.750615, 0.806835]",
+          "output": "15.538411",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.990505, 0.412618, 0.372018, 0.776413, 0.340804, 0.930757, 0.858413, 0.428994, 0.750871, 0.754543]",
+          "output": "19.242836",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.103124, 0.902553, 0.505252, 0.826457, 0.32005, 0.895523, 0.389202, 0.010838, 0.905382, 0.091287]",
+          "output": "12.174252",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.319314, 0.950062, 0.950607, 0.573438, 0.631837, 0.448446, 0.293211, 0.328665, 0.672518, 0.752375]",
+          "output": "20.559546",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.791579, 0.789618, 0.091206, 0.49442, 0.057559, 0.549529, 0.441531, 0.887704, 0.350915, 0.117067]",
+          "output": "17.779745",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.142992, 0.761511, 0.618218, 0.101123, 0.084107, 0.700969, 0.072763, 0.82186, 0.706242, 0.081349]",
+          "output": "4.522386",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.084838, 0.98664, 0.374271, 0.370642, 0.8128, 0.947249, 0.986001, 0.753378, 0.37626, 0.083501]",
+          "output": "9.973174",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.777147, 0.558404, 0.424222, 0.906354, 0.111197, 0.492625, 0.011354, 0.468661, 0.056303, 0.118818]",
+          "output": "19.626372",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.117526, 0.64921, 0.746045, 0.583369, 0.962173, 0.374871, 0.285712, 0.868599, 0.223596, 0.963223]",
+          "output": "13.974458",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.012154, 0.969879, 0.04316, 0.891143, 0.527701, 0.992965, 0.073797, 0.553854, 0.969303, 0.523098]",
+          "output": "17.598245",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.629399, 0.695749, 0.454541, 0.627558, 0.584314, 0.901158, 0.045446, 0.280963, 0.950411, 0.890264]",
+          "output": "16.397829",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.455657, 0.620133, 0.277381, 0.188121, 0.463698, 0.353352, 0.583656, 0.077735, 0.974395, 0.986211]",
+          "output": "14.038691",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.698162, 0.536096, 0.309528, 0.813795, 0.684731, 0.162617, 0.910927, 0.822537, 0.9498, 0.72572]",
+          "output": "22.763425",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.613415, 0.418243, 0.932728, 0.866064, 0.045219, 0.026367, 0.376463, 0.810553, 0.987276, 0.150417]",
+          "output": "17.77363",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.594131, 0.380891, 0.969914, 0.842119, 0.838329, 0.468693, 0.41482, 0.273407, 0.056375, 0.864722]",
+          "output": "23.211993",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.812901, 0.999718, 0.996637, 0.555432, 0.768987, 0.944766, 0.849647, 0.247348, 0.450544, 0.129159]",
+          "output": "19.511998",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.954051, 0.606175, 0.228643, 0.671701, 0.618128, 0.358163, 0.113558, 0.671573, 0.520308, 0.772318]",
+          "output": "19.571641",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.520164, 0.852182, 0.551907, 0.560938, 0.876654, 0.403483, 0.134015, 0.028783, 0.755137, 0.62031]",
+          "output": "19.110342",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.70408, 0.212964, 0.136371, 0.014545, 0.350588, 0.589918, 0.392244, 0.437475, 0.904159, 0.348255]",
+          "output": "7.970653",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.513989, 0.783653, 0.396543, 0.622087, 0.862364, 0.949521, 0.147073, 0.926588, 0.492116, 0.258244]",
+          "output": "22.036303",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.459136, 0.980033, 0.492618, 0.328752, 0.633401, 0.240146, 0.075863, 0.12888, 0.128046, 0.151903]",
+          "output": "17.268015",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.138827, 0.640875, 0.18188, 0.345667, 0.896788, 0.473962, 0.667558, 0.17232, 0.192289, 0.040869]",
+          "output": "13.995024",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.168935, 0.27859, 0.17701, 0.088703, 0.120636, 0.460779, 0.206334, 0.36427, 0.503417, 0.690395]",
+          "output": "5.771489",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.039312, 0.79941, 0.6279, 0.081759, 0.873579, 0.920872, 0.061078, 0.276878, 0.806201, 0.74826]",
+          "output": "5.369292",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.184521, 0.209349, 0.370472, 0.484523, 0.618255, 0.368914, 0.462535, 0.747471, 0.036683, 0.252437]",
+          "output": "8.958133",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.71335, 0.895207, 0.511677, 0.532113, 0.107172, 0.447412, 0.532617, 0.242471, 0.269243, 0.377284]",
+          "output": "15.416067",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.020071, 0.322079, 0.211448, 0.327497, 0.119762, 0.890527, 0.593592, 0.679102, 0.789171, 0.498442]",
+          "output": "4.519976",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.08692, 0.537107, 0.586841, 0.745439, 0.43166, 0.12758, 0.283776, 0.363082, 0.645917, 0.570778]",
+          "output": "11.937933",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.356097, 0.986515, 0.605775, 0.237227, 0.101782, 0.152859, 0.245958, 0.160681, 0.186567, 0.285095]",
+          "output": "11.79308",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.173374, 0.896765, 0.080234, 0.524511, 0.410397, 0.982379, 0.112039, 0.397856, 0.96947, 0.865507]",
+          "output": "15.138845",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.817072, 0.257903, 0.170888, 0.668643, 0.929376, 0.556763, 0.571613, 0.279979, 0.769493, 0.187044]",
+          "output": "20.357628",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.323679, 0.425436, 0.50761, 0.24241, 0.114837, 0.61062, 0.288631, 0.581238, 0.154363, 0.48114]",
+          "output": "7.636147",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.532589, 0.051824, 0.336604, 0.134415, 0.063375, 0.98996, 0.322354, 0.809874, 0.254641, 0.681503]",
+          "output": "2.700033",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.760228, 0.595639, 0.471576, 0.411841, 0.348868, 0.929529, 0.830619, 0.965027, 0.124297, 0.730867]",
+          "output": "16.928599",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.93834, 0.181233, 0.066496, 0.741121, 0.574473, 0.841829, 0.139772, 0.795267, 0.201627, 0.163656]",
+          "output": "18.05301",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.164266, 0.814575, 0.665197, 0.523065, 0.35883, 0.877201, 0.392445, 0.816599, 0.439135, 0.376944]",
+          "output": "12.267494",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.46268, 0.301378, 0.747609, 0.50272, 0.232213, 0.899575, 0.383891, 0.543553, 0.906472, 0.624238]",
+          "output": "12.249486",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.116898, 0.939832, 0.627708, 0.334906, 0.139272, 0.794025, 0.620073, 0.533461, 0.893893, 0.788597]",
+          "output": "7.445432",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.151675, 0.311722, 0.248489, 0.743946, 0.033532, 0.56989, 0.762459, 0.876766, 0.342082, 0.821257]",
+          "output": "10.678314",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.110632, 0.846452, 0.127489, 0.397287, 0.797295, 0.149917, 0.229251, 0.722253, 0.720037, 0.641148]",
+          "output": "12.383205",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.693948, 0.542724, 0.251799, 0.345696, 0.181598, 0.908451, 0.583392, 0.400851, 0.462006, 0.947283]",
+          "output": "15.779235",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[0.153351, 0.58623, 0.505889, 0.611454, 0.01811, 0.872124, 0.932118, 0.565133, 0.696651, 0.922499]",
+          "output": "8.807754",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 10,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "metadata_category": "synthetic"
+        }
+      ]
+    },
+    {
+      "dataset": "friedman3",
+      "examples": [
+        {
+          "input": "[81.744356, 1250.25726, 0.238777, 8.97426]",
+          "output": "1.150975",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[34.181735, 836.0099, 0.110474, 7.584518]",
+          "output": "1.147135",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[25.942343, 528.193011, 0.354622, 9.505817]",
+          "output": "1.428613",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[37.969241, 1463.772334, 0.287239, 9.672942]",
+          "output": "1.505069",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[59.029494, 1431.612013, 0.296308, 8.08363]",
+          "output": "1.408405",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[26.806364, 1260.539437, 0.233608, 9.370133]",
+          "output": "1.51522",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[62.414891, 570.247671, 0.042093, 7.974715]",
+          "output": "0.241986",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[40.941165, 1089.881156, 0.017874, 7.801408]",
+          "output": "0.588488",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[55.204718, 715.360836, 0.987722, 7.186114]",
+          "output": "1.48461",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[43.612653, 275.274762, 0.427773, 8.527166]",
+          "output": "1.327822",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[29.446576, 1624.213013, 0.384327, 2.586051]",
+          "output": "1.557931",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[94.845331, 349.174477, 0.679647, 9.808708]",
+          "output": "1.236259",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[76.360579, 1677.998225, 0.218254, 9.718435]",
+          "output": "1.422213",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[14.011318, 854.271305, 0.949961, 1.292473]",
+          "output": "1.598303",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[86.846798, 428.102076, 0.786345, 9.258168]",
+          "output": "1.382589",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[48.74312, 1010.928364, 0.089411, 2.288699]",
+          "output": "1.209146",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[89.455223, 1551.732623, 0.417581, 4.351189]",
+          "output": "1.453262",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[79.985526, 1321.846915, 0.879118, 8.435083]",
+          "output": "1.572974",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[42.52135, 1443.284726, 0.944732, 2.607599]",
+          "output": "1.530648",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[2.246931, 1201.870778, 0.467402, 9.17967]",
+          "output": "1.710808",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[26.867736, 1256.58621, 0.613411, 9.321342]",
+          "output": "1.468314",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[54.163421, 1512.933653, 0.167034, 6.074677]",
+          "output": "1.539755",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[63.347822, 533.528401, 0.991169, 1.063859]",
+          "output": "1.447557",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[25.788769, 925.202119, 0.231672, 3.870381]",
+          "output": "1.307979",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[13.935607, 487.037684, 0.942732, 7.169269]",
+          "output": "1.553265",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[83.493024, 1739.145996, 0.649647, 10.811862]",
+          "output": "1.428927",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[98.440218, 1667.905647, 0.607737, 7.318135]",
+          "output": "1.558049",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[52.569018, 190.072456, 0.512689, 3.598036]",
+          "output": "1.010815",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[17.167929, 1278.311191, 0.23067, 7.340057]",
+          "output": "1.468021",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[27.230733, 1637.175431, 0.176528, 6.399854]",
+          "output": "1.287898",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[1.839068, 420.656679, 0.220486, 8.798454]",
+          "output": "1.50574",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[91.429881, 1053.475039, 0.186438, 2.069806]",
+          "output": "0.892731",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[11.775108, 1621.231187, 0.779584, 8.610279]",
+          "output": "1.40309",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[57.651648, 181.118813, 0.350125, 6.412666]",
+          "output": "0.908996",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[27.405522, 1264.989108, 0.057843, 10.62992]",
+          "output": "1.291005",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[55.4178, 611.421424, 0.969103, 4.418722]",
+          "output": "1.520086",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[65.142039, 1635.78338, 0.883786, 7.326219]",
+          "output": "1.429069",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[82.97418, 1712.01182, 0.927752, 10.320281]",
+          "output": "1.513833",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[20.642127, 1668.244052, 0.994908, 2.025097]",
+          "output": "1.558",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[1.099583, 900.353414, 0.173895, 10.372285]",
+          "output": "1.447937",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[13.688563, 1533.920873, 0.396242, 7.878857]",
+          "output": "1.698619",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[90.001864, 1505.343403, 0.758238, 1.678371]",
+          "output": "1.579844",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[87.389008, 646.955231, 0.696021, 4.009636]",
+          "output": "1.357012",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[59.74131, 1479.803383, 0.153896, 8.081721]",
+          "output": "1.316938",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[60.051686, 186.120421, 0.815833, 1.673506]",
+          "output": "1.215019",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[66.503667, 1099.746982, 0.224441, 6.821705]",
+          "output": "1.103439",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[17.537128, 501.412624, 0.223818, 4.458831]",
+          "output": "1.391064",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[91.441195, 322.625168, 0.536974, 7.209155]",
+          "output": "1.016938",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[41.877052, 251.376625, 0.59294, 1.45742]",
+          "output": "1.196733",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[38.313853, 1263.140672, 0.580086, 9.715368]",
+          "output": "1.490445",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[51.891771, 680.893025, 0.091487, 10.73489]",
+          "output": "1.056004",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[4.696597, 1309.663128, 0.877461, 10.688779]",
+          "output": "1.630794",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[16.628337, 232.431666, 0.2656, 8.496518]",
+          "output": "1.250566",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[73.803362, 640.730887, 0.129515, 2.300862]",
+          "output": "0.901142",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[8.279867, 1006.991884, 0.888748, 8.582632]",
+          "output": "1.70148",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[60.315211, 1417.411351, 0.955651, 1.245869]",
+          "output": "1.618761",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[24.534911, 646.386777, 0.862128, 1.221236]",
+          "output": "1.532761",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[38.929561, 1148.137496, 0.809516, 4.236102]",
+          "output": "1.464242",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[28.869374, 1573.021922, 0.655242, 5.886432]",
+          "output": "1.612617",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[35.567272, 1131.755165, 0.550857, 8.704074]",
+          "output": "1.553156",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[71.904591, 506.232869, 0.086987, 7.832954]",
+          "output": "0.639016",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[29.712172, 165.525511, 0.408453, 5.459027]",
+          "output": "1.220246",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[56.640464, 1547.081746, 0.372689, 3.736267]",
+          "output": "1.57783",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[47.60504, 160.410015, 0.259754, 10.971245]",
+          "output": "0.665451",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[66.367117, 1554.601008, 0.72342, 5.261813]",
+          "output": "1.643592",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[93.682974, 989.750314, 0.495876, 5.51387]",
+          "output": "1.401944",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[73.25721, 1659.751161, 0.081046, 2.636238]",
+          "output": "1.279637",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[21.494038, 1430.57851, 0.220183, 8.948095]",
+          "output": "1.433746",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[3.118314, 1755.916991, 0.683259, 7.936822]",
+          "output": "1.741794",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[26.226404, 698.596411, 0.076131, 3.207696]",
+          "output": "1.132456",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[59.507793, 1378.964114, 0.851207, 1.82381]",
+          "output": "1.455",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[5.142581, 782.269373, 0.495147, 7.804993]",
+          "output": "1.509132",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[49.636625, 909.602042, 0.480587, 7.545112]",
+          "output": "1.425698",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[59.684285, 1150.774314, 0.592408, 3.732595]",
+          "output": "1.525887",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[33.424389, 1552.92726, 0.824681, 10.508636]",
+          "output": "1.596987",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[77.09122, 1733.290193, 0.347809, 2.510579]",
+          "output": "1.38624",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[10.659825, 1380.736805, 0.678016, 5.323348]",
+          "output": "1.556975",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[7.513778, 808.139294, 0.565732, 10.436159]",
+          "output": "1.76859",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[72.818876, 814.004379, 0.267028, 5.197273]",
+          "output": "1.42029",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        },
+        {
+          "input": "[49.549132, 1330.598939, 0.87863, 7.385259]",
+          "output": "1.572072",
+          "metadata_task_type": "regression",
+          "metadata_n_features": 4,
+          "metadata_feature_names": [
+            "f0",
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "metadata_category": "synthetic"
+        }
+      ]
+    },
+    {
+      "dataset": "diabetes",
+      "examples": [
+        {
+          "input": "[4.0, 127.9782, 67.2701, 22.6791, 64.7387, 36.6585, 0.717, 31.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[1.0, 132.3901, 72.3807, 26.609, 161.6376, 23.7209, 0.8106, 21.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[5.0, 125.8699, 76.9189, 14.0405, 29.4153, 31.4885, 0.3125, 29.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[3.0, 126.4941, 64.1631, 28.3584, 116.5347, 35.0014, 0.4447, 30.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[4.0, 121.6978, 82.1845, 20.5471, 29.9601, 36.1828, 1.1043, 36.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[1.0, 137.3625, 69.5023, 32.7405, 178.7657, 29.5774, 0.4265, 25.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[4.0, 122.1162, 85.918, 16.3035, 89.3385, 19.9944, 0.5908, 37.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[0.0, 115.8157, 80.9278, 28.6966, 112.0937, 31.3927, 0.4088, 21.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[4.0, 112.4287, 77.7708, 28.1113, 83.3245, 32.7835, 0.489, 33.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[4.0, 97.2132, 92.1506, 22.6369, 29.085, 31.9775, 1.1144, 28.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[6.0, 119.3079, 67.9775, 19.767, 84.7212, 25.9453, 0.094, 38.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[4.0, 71.9428, 72.133, 33.5452, 64.3864, 35.7266, 0.5122, 28.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[6.0, 96.9504, 73.2099, 24.43, 26.3433, 36.64, 0.7432, 40.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[3.0, 83.6828, 67.4103, 30.6429, 62.9254, 32.4806, 0.4038, 27.0]",
+          "output": "0",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[2.0, 116.0586, 68.4084, 20.8067, 76.7229, 27.3518, 0.2082, 28.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[6.0, 133.2557, 59.4847, 31.9695, 92.3447, 43.6402, 0.6797, 44.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[0.0, 113.0246, 80.4132, 11.6551, 30.2138, 25.2189, 0.08, 31.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[7.0, 114.8493, 84.6824, 37.4413, 162.2267, 35.1734, 0.08, 42.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[2.0, 112.7859, 62.003, 20.1996, 54.7643, 29.5427, 0.5133, 34.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[5.0, 144.8163, 79.7402, 27.5792, 127.9919, 36.9841, 0.2047, 42.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[4.0, 137.3067, 71.1177, 29.4162, 122.2692, 37.6156, 0.7054, 35.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[3.0, 124.4834, 72.375, 37.6483, 200.2992, 29.5483, 0.3828, 29.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[1.0, 123.836, 62.5543, 22.3743, 88.1986, 31.8787, 0.4914, 32.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[4.0, 131.3012, 66.8716, 32.9282, 195.9149, 26.68, 0.3102, 39.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[0.0, 142.3858, 76.7222, 27.2819, 171.0523, 26.3109, 0.4343, 21.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[4.0, 118.5622, 64.0869, 23.8044, 67.146, 37.3292, 0.08, 34.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[0.0, 88.0902, 76.035, 38.7244, 131.6587, 33.3839, 0.6174, 22.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[6.0, 145.0891, 70.3615, 25.1908, 127.3378, 30.7347, 0.7596, 39.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[3.0, 157.3428, 83.0214, 13.9964, 105.1339, 25.3581, 0.4207, 23.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[4.0, 130.6712, 75.7144, 29.2682, 108.9581, 35.7824, 0.4839, 32.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[5.0, 125.6039, 81.5751, 24.8714, 127.4099, 25.9087, 0.2378, 41.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[3.0, 76.0745, 72.037, 24.2916, 14.0, 36.6979, 0.4166, 31.0]",
+          "output": "0",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[1.0, 119.0657, 50.5241, 20.1818, 79.8514, 24.0996, 0.7824, 29.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[0.0, 116.8309, 70.8679, 22.535, 77.9531, 29.4052, 0.3221, 21.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[3.0, 135.0354, 68.1443, 19.9088, 85.9666, 28.9413, 0.2896, 29.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[4.0, 95.1103, 69.7345, 29.8698, 90.8174, 31.7583, 0.3993, 29.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[6.0, 136.8334, 63.5351, 21.0594, 118.559, 26.6747, 0.5647, 41.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[2.0, 121.0462, 60.0368, 25.105, 101.9959, 30.8283, 0.9191, 32.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[1.0, 109.1778, 71.5769, 14.5616, 19.7546, 26.9214, 0.1838, 26.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[4.0, 110.4869, 74.6344, 30.9706, 129.5961, 28.0538, 0.4994, 29.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[2.0, 187.6111, 57.5891, 31.646, 234.2788, 35.2187, 0.5477, 25.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[9.0, 132.2001, 54.3138, 26.9792, 144.1972, 28.7891, 0.4169, 50.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[5.0, 111.8232, 69.7104, 26.1404, 55.6119, 36.4778, 0.5336, 40.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[0.0, 143.2794, 85.6041, 20.993, 134.8939, 26.0575, 0.8423, 23.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[0.0, 123.4529, 92.8817, 29.2289, 110.5803, 35.3563, 0.6035, 21.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[2.0, 111.6222, 74.8787, 15.7724, 23.277, 29.2398, 0.6598, 21.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[2.0, 150.1672, 82.7323, 21.3544, 136.7031, 27.6834, 0.7061, 34.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[2.0, 76.3399, 54.9194, 24.5086, 40.3545, 27.1272, 0.6605, 28.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[2.0, 88.1991, 63.1745, 20.5288, 36.6763, 26.4587, 0.08, 29.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[2.0, 104.71, 66.1291, 16.2742, 14.0, 30.8072, 0.2725, 31.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[6.0, 91.2363, 73.2605, 14.1159, 14.0, 22.7039, 0.5587, 38.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[3.0, 117.0316, 75.2076, 26.53, 126.7807, 27.6147, 0.159, 29.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[7.0, 105.9714, 64.3932, 26.4823, 91.3384, 29.5138, 0.6382, 38.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[1.0, 131.3462, 75.9981, 19.7897, 55.8945, 34.9637, 0.08, 21.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[2.0, 115.7609, 67.783, 14.7844, 25.9365, 29.1562, 0.7597, 29.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[3.0, 124.3735, 82.6922, 9.9814, 28.3389, 23.8342, 0.4057, 30.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[3.0, 135.6191, 60.5867, 28.4191, 135.5701, 32.3122, 0.411, 27.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[3.0, 114.7156, 54.956, 11.0283, 14.0, 32.0639, 0.3022, 39.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[0.0, 112.5521, 86.3565, 30.7201, 170.4819, 23.8861, 0.4609, 21.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[2.0, 97.336, 61.3217, 21.4443, 31.2083, 30.6592, 0.6169, 29.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[1.0, 113.8781, 57.8906, 21.2701, 54.748, 29.1919, 0.1866, 28.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[5.0, 79.2904, 59.1369, 34.1955, 102.9542, 30.7794, 0.3662, 31.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[5.0, 112.3342, 89.9891, 29.05, 137.3403, 24.8889, 0.269, 40.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[7.0, 130.8932, 65.0569, 21.7046, 62.8359, 35.069, 0.5313, 43.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[9.0, 138.4121, 87.6203, 30.6923, 155.5929, 33.5915, 0.124, 53.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[2.0, 123.143, 68.9377, 33.101, 131.7156, 35.2965, 0.2397, 32.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[3.0, 112.7992, 85.8324, 28.786, 88.4512, 34.4205, 0.6704, 30.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[1.0, 132.2067, 70.7105, 43.0357, 216.5276, 36.2592, 0.5597, 30.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[5.0, 106.3125, 74.9472, 20.738, 56.166, 29.6396, 0.7878, 45.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[5.0, 124.5109, 59.2256, 29.9148, 136.7118, 32.1588, 0.2563, 37.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[5.0, 160.1533, 58.6282, 14.4799, 68.2114, 34.5149, 0.4817, 34.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[5.0, 145.1787, 70.2206, 38.8912, 203.317, 39.2251, 0.08, 40.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[5.0, 117.3711, 71.3011, 31.1197, 164.5053, 25.2341, 0.7022, 37.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[7.0, 77.4173, 68.0857, 36.9478, 140.8823, 25.2179, 0.5165, 42.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[2.0, 129.6876, 79.7499, 26.0338, 113.3341, 33.1899, 0.8051, 21.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[0.0, 132.4929, 75.1414, 25.6292, 112.6482, 33.538, 0.3191, 25.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[4.0, 147.9941, 91.8764, 21.1789, 124.2702, 30.2289, 0.4101, 35.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[3.0, 124.2102, 68.015, 23.6256, 145.0952, 23.9703, 0.4091, 27.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[3.0, 112.8591, 73.5902, 21.0714, 65.8747, 30.4332, 0.5749, 30.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        },
+        {
+          "input": "[2.0, 119.1061, 47.4943, 33.684, 118.1442, 38.4734, 0.525, 22.0]",
+          "output": "1",
+          "metadata_task_type": "classification",
+          "metadata_n_features": 8,
+          "metadata_feature_names": [
+            "preg",
+            "plas",
+            "pres",
+            "skin",
+            "insu",
+            "mass",
+            "pedi",
+            "age"
+          ],
+          "metadata_category": "real"
+        }
+      ]
+    }
+  ]
+}

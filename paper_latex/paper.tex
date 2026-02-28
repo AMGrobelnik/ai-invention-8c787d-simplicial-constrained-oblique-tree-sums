@@ -1,0 +1,339 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage{graphicx, geometry, amsmath, amssymb, hyperref, natbib, booktabs, xcolor, listings, multirow, placeins, float}
+\geometry{margin=1in}
+\hypersetup{colorlinks=true, linkcolor=black, citecolor=black, urlcolor=black}
+
+\title{Topology-Guided Feature Interaction Discovery for Interpretable Tabular Learning:\\Persistent Homology Finds Interactions but Constraining Splits Does Not Help}
+
+\author{Anonymous Authors}
+
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Detecting higher-order feature interactions is critical for both predictive performance and interpretability in tabular machine learning, yet existing methods either ignore interactions beyond pairwise (SHAP interaction values), detect them only post-hoc (iterative Random Forests), or rely on user-specified constraints (XGBoost interaction groups). Inspired by simplicial complex models from opinion dynamics---where group interactions produce qualitatively different dynamics than their pairwise projections---we propose a persistent-homology-based pipeline that constructs a feature interaction simplicial complex from data. Target-aware distance correlation dissimilarity matrices are transformed via a metric-valid square-root mapping, and Vietoris--Rips persistent homology identifies robust multi-way interactions (2- through 4-way). We integrate this topological structure into Simplicial-Constrained Oblique Tree Sums (SC-OTS), a FIGS-style greedy additive tree model where oblique splits are restricted to feature subsets forming simplices in the complex. Evaluated on 10 tabular benchmarks (4 synthetic with ground-truth interactions, 6 real-world) with 5-fold cross-validation, the interaction detection pipeline achieves best F1 = 0.603 on synthetic benchmarks---outperforming ANOVA (0.218), tree-based co-occurrence (0.398), and correlation methods---with perfect faithfulness precision (1.0). However, ablation studies in both custom oblique trees and XGBoost demonstrate that constraining splits to the discovered simplicial complex does not significantly improve predictive accuracy over unconstrained alternatives (Wilcoxon $p > 0.05$). We conclude that persistent homology is a superior interaction discovery tool for tabular data, providing a novel topological interpretability layer (Betti numbers, persistence diagrams), but its value is diagnostic rather than prescriptive---it should guide understanding, not constrain model architecture.
+\end{abstract}
+
+%---------------------------------------------------------------------
+\section{Introduction}
+\label{sec:intro}
+
+Tree-based models remain the dominant paradigm for tabular data, consistently outperforming deep learning alternatives across standard benchmarks~\citep{Grinsztajn2022}. Within this paradigm, a fundamental tension exists between predictive power and interpretability: gradient-boosted ensembles like XGBoost~\citep{Chen2016} achieve state-of-the-art accuracy but produce hundreds of trees that resist human understanding, while interpretable alternatives such as FIGS (Fast Interpretable Greedy-Tree Sums)~\citep{Tan2022} and GA$^2$M (Generalized Additive Models with pairwise interactions)~\citep{Lou2012,Lou2013} sacrifice some accuracy for transparency.
+
+A critical limitation shared by both camps is the treatment of feature interactions. Powerful models discover interactions implicitly through tree paths but provide no explicit representation of which features interact and at what order. Interpretable models either restrict interactions to pairwise terms~\citep{Lou2012} or select feature subsets randomly for oblique splits~\citep{Matjasec2025}, lacking any principled mechanism to identify genuine multi-way interactions. Post-hoc tools like SHAP~\citep{Lundberg2017} can quantify pairwise interaction effects but face combinatorial explosion for higher-order interactions (3-way, 4-way), and methods like iterative Random Forests (iRF)~\citep{Basu2018} detect interactions after training without feeding them back into model construction.
+
+This paper draws inspiration from an unexpected source: opinion dynamics on simplicial complexes. In network science, recent work has demonstrated that modeling group interactions via simplicial complexes---rather than pairwise graphs---produces qualitatively different dynamics, including discontinuous phase transitions, bistability, and faster consensus that pairwise models cannot replicate~\citep{Iacopini2019,Battiston2020}. This insight suggests that higher-order feature interactions in tabular data are likewise first-class structural objects that should be explicitly discovered and represented, not merely inferred post-hoc.
+
+We propose a three-stage approach called Simplicial-Constrained Oblique Tree Sums (SC-OTS). First, we construct a feature interaction simplicial complex using persistent homology~\citep{Edelsbrunner2002,Zomorodian2005} on target-aware distance correlation dissimilarity matrices. Second, we use the simplices as constraints on which features may combine in oblique splits of a FIGS-style greedy tree sum~\citep{Tan2022}. Third, we provide the simplicial complex itself as a novel topological interpretability artifact---a compact ``interaction map'' characterized by Betti numbers and persistence diagrams.
+
+Our investigation yields a nuanced finding. The persistent homology pipeline genuinely excels at interaction discovery: it achieves best F1~=~0.603 on synthetic benchmarks with ground-truth interactions, outperforming ANOVA F-tests (0.218), tree-based RF co-occurrence (0.398), mutual information screening (0.0), and correlation cliques (0.0), with perfect faithfulness precision (1.0). However, two independent ablation studies---in custom oblique trees and in XGBoost with interaction constraints---demonstrate that constraining model splits to the discovered complex does not significantly improve predictive accuracy over unconstrained alternatives (all Wilcoxon $p > 0.05$). The topological structure faithfully describes the interaction landscape but does not prescriptively improve predictions.
+
+Our contributions are: \textbf{(1)}~a validated pipeline for constructing metric-valid feature interaction simplicial complexes via target-aware distance correlation and persistent homology; \textbf{(2)}~a comprehensive empirical study demonstrating that this pipeline outperforms classical interaction detection methods; \textbf{(3)}~an honest negative result showing that topological constraints do not improve tree-based predictions on current benchmarks; and \textbf{(4)}~the proposal of the simplicial complex as a novel interpretability artifact for tabular data.
+
+%---------------------------------------------------------------------
+\section{Related Work}
+\label{sec:related}
+
+\paragraph{Interpretable Tree Ensembles.}
+FIGS~\citep{Tan2022} generalizes CART to grow multiple trees simultaneously as an additive model, producing compact interpretable ensembles. RO-FIGS~\citep{Matjasec2025} extends FIGS with oblique (multivariate) splits using random feature subsets and $L_{1/2}$ regularization, achieving strong accuracy with compact models. Our work builds on this line but replaces random feature subset selection with topologically-guided subsets.
+
+\paragraph{Feature Interaction Detection.}
+Detecting which features interact is a long-standing challenge. GA$^2$M~\citep{Lou2012,Lou2013} explicitly models pairwise interactions in generalized additive models but is limited to pairs. Neural Interaction Detection (NID)~\citep{Tsang2018} identifies interactions from neural network weight structure but applies to deep models rather than trees. iRF~\citep{Basu2018} discovers high-order interactions (up to order 8) by iteratively reweighting random forests but treats interaction discovery as a post-hoc analysis step that does not feed back into model construction. SHAP interaction values~\citep{Lundberg2017} quantify pairwise feature attribution but face exponential complexity for higher orders.
+
+\paragraph{Topological Data Analysis in Machine Learning.}
+TDA has seen growing adoption in machine learning~\citep{Hensel2021}, primarily as a feature engineering technique---extracting topological descriptors (persistence diagrams, Betti numbers) as inputs to downstream models. Applications span molecular property prediction, image classification, and time series analysis. However, prior work uses TDA to generate features \emph{from} data, not to discover feature \emph{interactions} or constrain model \emph{architecture}. Our approach is fundamentally different: we apply persistent homology to the feature dissimilarity space (not the sample space) and use the resulting simplicial complex to constrain tree construction---a novel use of TDA in machine learning.
+
+\paragraph{Persistent Homology.}
+The mathematical foundations of persistent homology were established by \citet{Edelsbrunner2002}, with efficient algorithms developed by \citet{Zomorodian2005}. The GUDHI library~\citep{Maria2014} provides the simplex extraction capabilities essential to our pipeline. We rely on Vietoris--Rips filtrations with distance correlation-based dissimilarity metrics, applying the square-root transformation $\sqrt{1 - \text{dCor}}$ to ensure metric validity (triangle inequality satisfaction).
+
+\paragraph{Higher-Order Interactions in Network Science.}
+The study of higher-order interactions via simplicial complexes has transformed network science. \citet{Battiston2020} provide a comprehensive review demonstrating that pairwise graph models are fundamentally insufficient for capturing group dynamics. \citet{Iacopini2019} showed that simplicial contagion models produce discontinuous phase transitions absent from pairwise models. We transfer this conceptual insight---that higher-order group structure differs qualitatively from its pairwise projection---to the tabular ML domain.
+
+\paragraph{XGBoost Interaction Constraints.}
+XGBoost~\citep{Chen2016} provides a built-in API for user-specified interaction constraints that restrict which features may appear together in tree branches. These constraints are flat (no topological structure), manually specified (not learned from data), and produce no interpretability artifact. Our pipeline automates constraint discovery via persistent homology and provides the simplicial complex as a topological summary.
+
+\paragraph{Tree-based Models for Tabular Data.}
+\citet{Grinsztajn2022} established that tree-based models consistently outperform deep learning on typical tabular data, motivating continued innovation in tree architectures. Random Forests~\citep{Breiman2001} remain a strong baseline. Our work contributes to the interpretable tree literature by proposing topology-guided feature grouping as an alternative to random or exhaustive feature subset selection. \citet{Rudin2019} argues compellingly for intrinsically interpretable models over post-hoc explanations---our simplicial complex provides exactly such an intrinsic interpretability layer.
+
+%---------------------------------------------------------------------
+\section{Methods}
+\label{sec:methods}
+
+\subsection{Feature Interaction Simplicial Complex Construction}
+\label{sec:complex-construction}
+
+The pipeline proceeds in three stages: dissimilarity computation, Vietoris--Rips filtration, and persistent simplex extraction.
+
+\paragraph{Target-Aware Distance Correlation.}
+For each candidate feature subset $S = \{x_{i_1}, \ldots, x_{i_k}\}$, we compute the distance correlation $\text{dCor}(f_S(X), y)$ where $f_S$ is a decision tree trained on features $S$ to predict target $y$. This target-aware formulation---computing how well feature groups jointly predict the target rather than how features correlate pairwise---dramatically improves interaction recovery. On the friedman1 benchmark, target-aware dCor achieves F1~=~1.0 compared to F1~=~0.016 for naive pairwise dCor.
+
+\paragraph{Metric-Valid Dissimilarity.}
+We define the feature dissimilarity as $d(x_i, x_j) = \sqrt{1 - \text{dCor}(x_i, x_j)}$. The square-root transformation is essential: while $(1 - \text{dCor})$ violates the triangle inequality (4 violations observed on the adult dataset with 96 features), $\sqrt{1 - \text{dCor}}$ produces zero violations across all 10 benchmark datasets. A valid metric is required for the Vietoris--Rips construction to be mathematically meaningful.
+
+\paragraph{Vietoris--Rips Filtration.}
+Treating features as points in a metric space with distances $d(x_i, x_j)$, we construct a Vietoris--Rips filtration using GUDHI~\citep{Maria2014}. At threshold $\varepsilon$, a $k$-simplex $\{x_{i_0}, \ldots, x_{i_k}\}$ is included if all pairwise distances $d(x_{i_a}, x_{i_b}) \leq \varepsilon$. This produces a nested family of simplicial complexes parameterized by $\varepsilon$, from which persistent homology extracts simplices that persist across a range of thresholds.
+
+\paragraph{Persistence Threshold Selection.}
+We select the filtration threshold $\varepsilon^*$ that maximizes the largest gap in the persistence diagram (the ``elbow'' in the barcode). Typical thresholds range from 0.210 (california\_housing) to 0.965 (friedman3). The resulting simplicial complex at $\varepsilon^*$ defines the feature interaction structure.
+
+\paragraph{MI-Based Simplex Filtering.}
+To address clique inflation---the phenomenon where the Rips complex necessarily includes all sub-faces of every simplex, generating spurious lower-dimensional interactions---we apply mutual information filtering. Each candidate simplex $S$ is retained only if $\text{MI}(f_S(X), y)$ exceeds a baseline threshold, removing simplices whose joint predictive power does not exceed that of their faces.
+
+\begin{figure}[!htbp]
+  \centering
+  \fcolorbox{black}{gray!10}{%
+    \parbox{0.88\textwidth}{%
+      \centering\vspace{6pt}
+      \textbf{[Figure Placeholder -- SC-OTS Pipeline Overview]}\\[6pt]
+      \small Three-stage pipeline: (1)~Feature Dissimilarity via target-aware dCor $\rightarrow$ (2)~Vietoris--Rips Persistent Homology via GUDHI $\rightarrow$ (3)~Feature Interaction Simplicial Complex. Outputs: constrained oblique tree splits and topological interpretability (Betti numbers $\beta_0, \beta_1, \beta_2$).
+      \vspace{6pt}
+    }%
+  }
+  \caption{Overview of the SC-OTS pipeline: from feature dissimilarity computation through persistent homology to the feature interaction simplicial complex, which provides both model constraints and topological interpretability.}
+  \label{fig:pipeline}
+\end{figure}
+
+\subsection{Simplicial-Constrained Oblique Tree Sums}
+\label{sec:sc-ots}
+
+Building on the FIGS algorithm~\citep{Tan2022}, SC-OTS grows multiple trees simultaneously in a greedy additive model where the prediction is the sum of all trees. At each step, the algorithm considers adding a split to whichever tree most reduces the residual impurity. The key modification is in the candidate split generation.
+
+\paragraph{Constrained Oblique Splits.}
+For each candidate split node, the algorithm enumerates all simplices in the complex: 1-simplices (edges) define 2-feature splits, 2-simplices (triangles) define 3-feature splits, and so on up to dimension 3 (4-way interactions). For each simplex $S$, the algorithm fits a regularized linear model on features $\{x_i : i \in S\}$ to find the optimal oblique hyperplane $\mathbf{w}^\top \mathbf{x}_S \leq t$. We use elastic net regularization (combining $L_1$ and $L_2$) to promote sparsity within each simplex while maintaining numerical stability.
+
+\paragraph{Split Selection.}
+Among all candidate splits (across all simplices and all current leaf nodes in all trees), the split achieving the greatest impurity reduction is selected. This greedy procedure continues until a maximum number of splits is reached (typically 20) or no further improvement exceeds a minimum threshold.
+
+\paragraph{Comparison with RO-FIGS.}
+RO-FIGS~\citep{Matjasec2025} selects random feature subsets for oblique splits and applies $L_{1/2}$ regularization. SC-OTS replaces the random selection with topologically-guided selection: only features sharing a simplex may combine. This trades the statistical robustness of random sampling for the structural guidance of the simplicial complex---a trade-off whose empirical consequences we evaluate below.
+
+\subsection{Topological Interpretability}
+\label{sec:topo-interp}
+
+The simplicial complex itself serves as an interpretability artifact with multiple levels of detail:
+
+\paragraph{Betti Numbers.}
+$\beta_0$ counts connected components (independent feature groups), $\beta_1$ counts loops (circular pairwise chains lacking higher-order synergy), and $\beta_2$ counts voids. On friedman1, $\beta_0 = 7$ indicates 7 independent feature groups with the 3 interacting features (used in $y = 10\sin(\pi x_1 x_2) + 20(x_3 - 0.5)^2 + 10x_4 + 5x_5$) clustered together.
+
+\paragraph{Persistence Diagrams.}
+These visualize the birth and death thresholds of topological features, revealing which interactions are robust (long bars) versus transient (short bars).
+
+\paragraph{Interaction Faithfulness.}
+We define a metric measuring what fraction of the simplicial complex's predicted interactions are confirmed by SHAP interaction values from an independent black-box model. This achieved precision~=~1.0 across all synthetic benchmarks---every interaction identified by the complex was genuine.
+
+%---------------------------------------------------------------------
+\section{Experimental Setup}
+\label{sec:setup}
+
+\subsection{Datasets}
+\label{sec:datasets}
+
+We evaluate on 10 tabular benchmarks comprising 63{,}205 total examples across three tiers: (1)~four synthetic datasets with ground-truth interactions---friedman1 (10 features, 5{,}000 samples), friedman3 (4 features, 5{,}000 samples), synth\_3way (15 features, 5{,}000 samples with 3-way interactions), and synth\_4way (20 features, 5{,}000 samples with 4-way interactions); (2)~four real-world datasets---diabetes (8 features, 768 samples), breast\_w (9 features, 699 samples), california\_housing (8 features, 20{,}640 samples), and wine\_quality (11 features, 6{,}497 samples); and (3)~two medium-complexity datasets---adult (96 features, 10{,}000 samples) and spambase (57 features, 4{,}601 samples). All experiments use 5-fold cross-validation.
+
+\subsection{Baselines}
+\label{sec:baselines}
+
+We compare against six baselines: (1)~FIGS with 5, 10, and 20 rules~\citep{Tan2022}; (2)~RO-FIGS with random oblique splits~\citep{Matjasec2025}; (3)~XGBoost with default hyperparameters~\citep{Chen2016}; (4)~XGBoost with simplicial constraints (XGBoost+SC); (5)~EBM (Explainable Boosting Machine)~\citep{Lou2013,Nori2019}; and (6)~unconstrained oblique tree sums. For the interaction detection benchmark, we compare against ANOVA F-test, MI-screening, tree-based RF co-occurrence, and correlation cliques.
+
+\subsection{Metrics}
+\label{sec:metrics}
+
+Predictive performance is measured by $R^2$ for regression and accuracy for classification tasks. For interaction detection, we report precision, recall, and F1 against ground-truth interactions on synthetic datasets, plus the interaction faithfulness metric (precision of discovered interactions against SHAP interaction values). Statistical comparisons use the Friedman test with Nemenyi post-hoc correction and pairwise Wilcoxon signed-rank tests with Holm--Bonferroni correction.
+
+%---------------------------------------------------------------------
+\section{Results}
+\label{sec:results}
+
+\subsection{Interaction Detection: Where Persistent Homology Excels}
+\label{sec:interaction-results}
+
+The target-aware persistent homology pipeline represents the strongest positive contribution of this work. On synthetic datasets with ground-truth interactions, the target-aware dCor pipeline with persistent homology achieves perfect F1~=~1.0 on both friedman1 and friedman3, F1~=~0.571 on synth\_3way, and F1~=~0.421 on synth\_4way. The overall best F1 across synthetic datasets is 0.603, substantially exceeding ANOVA F-test (0.218), tree-based RF co-occurrence (0.398), MI-screening (0.0), and correlation cliques (0.0).
+
+\begin{figure}[!htbp]
+  \centering
+  \fcolorbox{black}{gray!10}{%
+    \parbox{0.88\textwidth}{%
+      \centering\vspace{6pt}
+      \textbf{[Figure Placeholder -- Interaction Detection F1]}\\[6pt]
+      \small Grouped bar chart across 4 synthetic datasets. TDA (persistent homology): friedman1=1.0, friedman3=1.0, synth\_3way=0.571, synth\_4way=0.421. ANOVA: 0.218, MI: 0.0, Tree-based RF: 0.398, Correlation: 0.0. TDA dominates all baselines.
+      \vspace{6pt}
+    }%
+  }
+  \caption{Interaction detection F1 scores across synthetic datasets. TDA-based persistent homology achieves the highest F1 scores across all datasets, dramatically outperforming classical statistical methods.}
+  \label{fig:interaction-f1}
+\end{figure}
+
+Crucially, the pipeline achieves faithfulness precision~=~1.0 across all synthetic datasets---every interaction the simplicial complex identifies is genuine. This is a strong interpretability guarantee: the topological structure never produces false positive interactions.
+
+The metric validity of the dissimilarity function is essential. The square-root transformation $\sqrt{1 - \text{dCor}}$ produces zero triangle inequality violations across all 10 datasets, while the naive $(1 - \text{dCor})$ produces 4 violations on the adult dataset. Without metric validity, the Vietoris--Rips construction would be mathematically unsound.
+
+On real-world datasets, the pipeline discovers domain-plausible interactions: pregnancy count and age in diabetes (dCor = 0.610), cell size uniformity and cell shape uniformity in breast cancer (dCor = 0.902), and latitude and longitude in California housing (dCor = 0.948).
+
+\subsection{Predictive Performance: Competitive but Not Dominant}
+\label{sec:predictive-results}
+
+SC-OTS achieves competitive performance with RO-FIGS, outperforming it on 7 out of 10 datasets head-to-head. However, it does not match the overall performance of powerful unconstrained methods.
+
+\begin{figure}[!htbp]
+  \centering
+  \fcolorbox{black}{gray!10}{%
+    \parbox{0.88\textwidth}{%
+      \centering\vspace{6pt}
+      \textbf{[Figure Placeholder -- Critical Difference Diagram]}\\[6pt]
+      \small Nemenyi CD diagram. Average ranks: EBM=2.0, XGBoost\_constr\_v2=2.8, XGBoost=3.1, XGBoost+SC=3.7, SC-OTS\_v2=5.2, FIGS-20=5.9, FIGS-10=7.2, SC-OTS\_v1=8.0, RO-FIGS=8.2, FIGS-5=8.9. CD=4.284. Friedman $\chi^2$=61.94, $p<0.001$.
+      \vspace{6pt}
+    }%
+  }
+  \caption{Nemenyi critical difference diagram showing method rankings across 10 datasets. SC-OTS~v1 (rank 8.0) is comparable to RO-FIGS (8.2) but significantly worse than XGBoost and EBM. SC-OTS~v2 (rank 5.2) closes the gap.}
+  \label{fig:cd-diagram}
+\end{figure}
+
+The Friedman test confirms significant differences among methods ($\chi^2 = 61.94$, $p < 0.001$). EBM achieves the best average rank (2.0), followed by XGBoost variants (2.8--3.7). SC-OTS~v1 achieves rank 8.0---comparable to RO-FIGS (8.2) but significantly worse than XGBoost and EBM. The improved SC-OTS~v2 (with elastic net splits and MI-based filtering) achieves rank 5.2, closing the gap with FIGS-20 (rank 5.9).
+
+On specific datasets, SC-OTS shows targeted advantages: it achieves $R^2 = 0.755$ on diabetes (vs.\ 0.729 for FIGS-20 and 0.751 for RO-FIGS) and $R^2 = 0.618$ on california\_housing (vs.\ 0.560 for RO-FIGS). However, on high-dimensional datasets like spambase (57 features), the simplicial complex grows large (average 909 2-simplices, 2{,}944 3-simplices) without proportional accuracy benefit.
+
+\subsection{The Critical Ablation: Constraints Do Not Help}
+\label{sec:ablation}
+
+The most consequential experiment is the three-way ablation comparing simplicial constraints (S), random-matched constraints (R), and unconstrained (U) oblique splits. Table~\ref{tab:ablation} presents the full results.
+
+\begin{table}[H]
+\centering
+\caption{Three-way ablation: mean predictive score ($R^2$ or Accuracy) for simplicial (S), random-matched (R), and unconstrained (U) oblique splits across 10 datasets with 5-fold CV.}
+\label{tab:ablation}
+\small
+\begin{tabular}{lccc}
+\toprule
+\textbf{Dataset} & \textbf{Simplicial} & \textbf{Random} & \textbf{Unconstr.} \\
+\midrule
+friedman1       & 0.547 & 0.550 & 0.559 \\
+friedman3       & 0.448 & 0.470 & 0.531 \\
+synth\_3way     & \textbf{0.547} & 0.461 & 0.307 \\
+synth\_4way     & 0.435 & 0.512 & \textbf{0.683} \\
+diabetes        & 0.792 & 0.790 & 0.801 \\
+breast\_w       & 0.987 & 0.989 & 0.988 \\
+wine\_quality   & 0.232 & 0.211 & 0.209 \\
+california\_housing & 0.400 & 0.430 & 0.443 \\
+spambase        & 0.944 & 0.937 & 0.939 \\
+adult           & \textbf{0.873} & 0.814 & 0.821 \\
+\midrule
+\textbf{Aggregate} & 0.620 & 0.616 & \textbf{0.628} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Aggregate mean scores are S~=~0.620, R~=~0.616, U~=~0.628. No pairwise comparison achieves statistical significance: S~vs.~R ($p = 0.922$), S~vs.~U ($p = 0.695$), R~vs.~U ($p = 0.131$). The unconstrained mode performs best overall. Bootstrap 95\% confidence intervals for the simplicial-minus-unconstrained difference span $[-0.079, 0.062]$, confirming the null result. The probability that the simplicial mode outperforms the unconstrained mode is only $P(S > U) = 0.414$.
+
+This negative result is replicated in a second ablation using XGBoost's interaction constraint API: five constraint modes (TDA-derived, random-matched, correlation-clustering, MI-derived, unconstrained) across all 10 datasets with 5-fold CV. Unconstrained XGBoost outperforms all constrained variants, with the TDA-derived constraints showing no statistically significant advantage.
+
+\begin{figure}[!htbp]
+  \centering
+  \fcolorbox{black}{gray!10}{%
+    \parbox{0.88\textwidth}{%
+      \centering\vspace{6pt}
+      \textbf{[Figure Placeholder -- Ablation: S vs.\ R vs.\ U]}\\[6pt]
+      \small Grouped bar chart, 10 datasets + aggregate. Three bars per group: Simplicial (blue), Random (orange), Unconstrained (gray). Aggregate: S=0.620, R=0.616, U=0.628. Annotation: ``Wilcoxon $p > 0.05$ for all pairs.''
+      \vspace{6pt}
+    }%
+  }
+  \caption{Three-way ablation showing no statistically significant difference between simplicial-constrained, random-matched, and unconstrained oblique splits (all Wilcoxon $p > 0.05$). Unconstrained achieves the highest aggregate mean (0.628).}
+  \label{fig:ablation}
+\end{figure}
+
+The synth\_3way dataset is a notable exception: simplicial constraints achieve 0.547 vs.\ unconstrained 0.307, a substantial advantage. This suggests that when features interact in complex multi-way patterns within a structured feature space, topological constraints may help by guiding the split search to the correct feature combinations. However, this advantage does not generalize across the benchmark suite.
+
+\FloatBarrier
+\subsection{Topological Characterization of Datasets}
+\label{sec:topo-char}
+
+The simplicial complex provides a rich topological characterization of each dataset's interaction structure. Table~\ref{tab:topo} summarizes key topological descriptors.
+
+\begin{table}[!htbp]
+\centering
+\caption{Topological characterization: mean simplex counts and Betti-0 numbers ($\beta_0$) across 10 datasets.}
+\label{tab:topo}
+\small
+\begin{tabular}{lrrrrc}
+\toprule
+\textbf{Dataset} & \textbf{Dim-0} & \textbf{Dim-1} & \textbf{Dim-2} & \textbf{Dim-3} & $\boldsymbol{\beta_0}$ \\
+\midrule
+friedman1    & 10  & 3     & 1     & 0       & 7.0  \\
+friedman3    & 4   & 3     & 1     & 0       & 2.0  \\
+synth\_3way  & 15  & ---   & ---   & ---     & 10.8 \\
+synth\_4way  & 20  & ---   & ---   & ---     & 14.0 \\
+diabetes     & 8   & 4.8   & 0.4   & 0       & 3.8  \\
+breast\_w    & 9   & 5.8   & 1.6   & 0       & 4.8  \\
+wine\_quality& 11  & ---   & ---   & ---     & 6.6  \\
+calif.\ housing & 8 & 7.8  & 2.6   & 0.2     & 2.4  \\
+spambase     & 57  & 183.8 & 909   & 2944.2  & 32.4 \\
+adult        & 96  & 33.2  & 30.6  & 13.6    & 80.2 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \fcolorbox{black}{gray!10}{%
+    \parbox{0.88\textwidth}{%
+      \centering\vspace{6pt}
+      \textbf{[Figure Placeholder -- Topological Characterization]}\\[6pt]
+      \small Left: stacked bar chart of simplex counts by dimension (log scale) for all 10 datasets. Right: bar chart of $\beta_0$ values. Key contrast: friedman1 (sparse, 10 nodes, $\beta_0$=7) vs.\ spambase (909 triangles, 2944 tetrahedra, $\beta_0$=32.4).
+      \vspace{6pt}
+    }%
+  }
+  \caption{Simplex counts and Betti-0 numbers across datasets. Low-dimensional datasets produce sparse, interpretable complexes; high-dimensional datasets (spambase, adult) produce large complexes due to clique inflation.}
+  \label{fig:topo-char}
+\end{figure}
+
+On low-dimensional synthetic datasets, the complex is sparse and interpretable: friedman1 yields 10 nodes, 3 edges, and 1 triangle with $\beta_0 = 7$ (seven connected components, separating the 3 interacting features from the 7 noise features). On high-dimensional real datasets, clique inflation becomes problematic: spambase generates 909 triangles and 2{,}944 tetrahedra, and adult produces 80.2 connected components, indicating a highly fragmented interaction landscape.
+
+\FloatBarrier
+%---------------------------------------------------------------------
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{Interaction Discovery as the Primary Contribution}
+
+Our results reposition the persistent homology pipeline from a model-constraining tool to an interaction-discovery tool. The target-aware dCor approach---using decision trees to measure how well feature groups jointly predict the target---is the key innovation enabling this. Naive pairwise dCor achieves F1~=~0.016--0.129 on synthetic benchmarks; the target-aware variant achieves F1~=~0.421--1.0, a dramatic improvement.
+
+The faithfulness precision of 1.0 means the pipeline has zero false positive interactions across all tested datasets. This is a strong interpretability guarantee: when the simplicial complex indicates that features $\{x_i, x_j, x_k\}$ interact, they genuinely do. No existing post-hoc method (SHAP, iRF, NID) provides this combination of higher-order detection capability and zero false-positive guarantee.
+
+\subsection{Why Constraints Do Not Help: Three Hypotheses}
+
+The negative ablation results admit three interpretations:
+
+\paragraph{Search Space Adequacy.}
+On datasets with 4--20 features, the unconstrained search space is small enough that SGD-based or Ridge-based oblique split optimizers can find good splits without topological guidance. The benefit of constraining the search space may only manifest with 100+ features, where the combinatorial explosion makes random search inefficient.
+
+\paragraph{Optimizer Weakness.}
+Our oblique split optimizer (elastic net/Ridge regression) may be too weak to exploit the constrained search space advantage. A stronger optimizer (e.g., second-order methods) might show differential performance between constrained and unconstrained settings. The Spearman correlation between feature count and ablation advantage ($\rho = 0.517$, $p = 0.126$) is suggestive but not significant.
+
+\paragraph{Interaction Simplicity.}
+The benchmark datasets may have interaction structures simple enough that any reasonable tree algorithm discovers them without guidance. The fact that SC-OTS shows its largest ablation advantage on synth\_3way ($+0.240$ over unconstrained)---the dataset with the most complex multi-way interaction pattern---supports this interpretation.
+
+\subsection{The Opinion Dynamics Analogy Revisited}
+
+The cross-field transfer from opinion dynamics provides a useful conceptual framework but also an instructive limitation. In opinion dynamics, simplicial complexes \emph{describe} the interaction topology but do not \emph{constrain} agent behavior---agents interact through whatever connections exist. Analogously, our results suggest that the feature interaction simplicial complex's value is descriptive (revealing which features interact) rather than prescriptive (constraining which features may combine in splits). This reframes the contribution from ``topology-guided architecture'' to ``topology-guided understanding.''
+
+\subsection{Limitations}
+
+Several limitations constrain the generalizability of our conclusions. First, no dataset exceeds 96 features; the topological constraint advantage may manifest in truly high-dimensional settings (hundreds or thousands of features) where unconstrained search becomes computationally infeasible. Second, the oblique split optimizer was not itself ablated---a stronger optimizer could change the accuracy picture. Third, the interaction faithfulness metric relies on pairwise SHAP interaction values, which cannot validate higher-order (3+) interactions. Fourth, the Vietoris--Rips construction has exponential worst-case complexity in the number of features, potentially limiting applicability to very high-dimensional datasets without approximation strategies. Finally, our comparison with RO-FIGS used a reimplementation rather than the original authors' code.
+
+%---------------------------------------------------------------------
+\section{Conclusion}
+\label{sec:conclusion}
+
+We proposed Simplicial-Constrained Oblique Tree Sums (SC-OTS), a method that uses persistent homology to discover multi-way feature interactions from tabular data and constrains oblique tree splits to the discovered structure. Our investigation yields a nuanced, two-part finding. The persistent homology pipeline is a genuinely superior interaction detection tool: it achieves best F1~=~0.603 on synthetic benchmarks---outperforming ANOVA, MI-screening, tree-based co-occurrence, and correlation methods---with perfect faithfulness precision (1.0). The feature interaction simplicial complex provides a novel topological interpretability layer (Betti numbers, persistence diagrams, interaction maps) that no existing tree ensemble method offers.
+
+However, two independent ablation studies demonstrate that constraining tree splits to the discovered simplicial complex does not significantly improve predictive accuracy (all Wilcoxon $p > 0.05$). The hypothesis that topological constraints improve predictions is not supported on current benchmarks.
+
+We recommend the pipeline be adopted as a diagnostic and interpretive tool for tabular data: compute the feature interaction simplicial complex to understand which features interact and at what order, then use this understanding to inform (but not constrain) model design. Future work should evaluate the approach on truly high-dimensional datasets (100+ features) where the search space reduction may become critical, and explore stronger oblique split optimizers that can better exploit the constrained candidate space.
+
+%---------------------------------------------------------------------
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

@@ -1,0 +1,140 @@
+\begin{thebibliography}{18}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Basu et~al.(2018)Basu, Kumbier, Brown, and Yu]{Basu2018}
+Sumanta Basu, Karl Kumbier, James~B. Brown, and Bin Yu.
+\newblock Iterative random forests to discover predictive and stable high-order
+  interactions.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 115\penalty0
+  (8):\penalty0 1943--1948, 2018.
+\newblock \doi{10.1073/pnas.1711236115}.
+
+\bibitem[Battiston et~al.(2020)Battiston, Cencetti, Iacopini, Latora, Lucas,
+  Patania, Young, and Petri]{Battiston2020}
+Federico Battiston, Giulia Cencetti, Iacopo Iacopini, Vito Latora, Maxime
+  Lucas, Alice Patania, Jean-Gabriel Young, and Giovanni Petri.
+\newblock Networks beyond pairwise interactions: Structure and dynamics.
+\newblock \emph{Physics Reports}, 874:\penalty0 1--92, 2020.
+\newblock arXiv:2006.01764.
+
+\bibitem[Breiman(2001)]{Breiman2001}
+Leo Breiman.
+\newblock Random forests.
+\newblock \emph{Machine Learning}, 45\penalty0 (1):\penalty0 5--32, 2001.
+\newblock \doi{10.1023/A:1010933404324}.
+
+\bibitem[Chen and Guestrin(2016)]{Chen2016}
+Tianqi Chen and Carlos Guestrin.
+\newblock {XGBoost}: A scalable tree boosting system.
+\newblock In \emph{Proceedings of the 22nd {ACM} {SIGKDD} International
+  Conference on Knowledge Discovery and Data Mining}, pages 785--794. {ACM},
+  2016.
+\newblock \doi{10.1145/2939672.2939785}.
+
+\bibitem[Edelsbrunner et~al.(2002)Edelsbrunner, Letscher, and
+  Zomorodian]{Edelsbrunner2002}
+Herbert Edelsbrunner, David Letscher, and Afra Zomorodian.
+\newblock Topological persistence and simplification.
+\newblock \emph{Discrete and Computational Geometry}, 28\penalty0 (4):\penalty0
+  511--533, 2002.
+\newblock \doi{10.1007/s00454-002-2885-2}.
+
+\bibitem[Grinsztajn et~al.(2022)Grinsztajn, Oyallon, and
+  Varoquaux]{Grinsztajn2022}
+L{\'{e}}o Grinsztajn, Edouard Oyallon, and Ga{\"{e}}l Varoquaux.
+\newblock Why do tree-based models still outperform deep learning on typical
+  tabular data?
+\newblock In \emph{Advances in Neural Information Processing Systems 35: Annual
+  Conference on Neural Information Processing Systems 2022, NeurIPS 2022, New
+  Orleans, LA, USA, November 28 - December 9, 2022}, 2022.
+\newblock URL
+  \url{http://papers.nips.cc/paper\_files/paper/2022/hash/0378c7692da36807bdec87ab043cdadc-Abstract-Datasets\_and\_Benchmarks.html}.
+
+\bibitem[Hensel et~al.(2021)Hensel, Moor, and Rieck]{Hensel2021}
+Felix Hensel, Michael Moor, and Bastian Rieck.
+\newblock A survey of topological machine learning methods.
+\newblock \emph{Frontiers in Artificial Intelligence}, 4:\penalty0 681108,
+  2021.
+\newblock \doi{10.3389/frai.2021.681108}.
+
+\bibitem[Iacopini et~al.(2019)Iacopini, Petri, Barrat, and
+  Latora]{Iacopini2019}
+Iacopo Iacopini, Giovanni Petri, Alain Barrat, and Vito Latora.
+\newblock Simplicial models of social contagion.
+\newblock \emph{Nature Communications}, 10:\penalty0 2485, 2019.
+\newblock \doi{10.1038/s41467-019-10431-6}.
+
+\bibitem[Lou et~al.(2012)Lou, Caruana, and Gehrke]{Lou2012}
+Yin Lou, Rich Caruana, and Johannes Gehrke.
+\newblock Intelligible models for classification and regression.
+\newblock In \emph{Proceedings of the 18th {ACM} {SIGKDD} International
+  Conference on Knowledge Discovery and Data Mining}, pages 150--158. {ACM},
+  2012.
+\newblock \doi{10.1145/2339530.2339556}.
+
+\bibitem[Lou et~al.(2013)Lou, Caruana, Gehrke, and Hooker]{Lou2013}
+Yin Lou, Rich Caruana, Johannes Gehrke, and Giles Hooker.
+\newblock Accurate intelligible models with pairwise interactions.
+\newblock In \emph{Proceedings of the 19th {ACM} {SIGKDD} International
+  Conference on Knowledge Discovery and Data Mining}, pages 623--631. {ACM},
+  2013.
+\newblock \doi{10.1145/2487575.2487579}.
+
+\bibitem[Lundberg and Lee(2017)]{Lundberg2017}
+Scott~M. Lundberg and Su-In Lee.
+\newblock A unified approach to interpreting model predictions.
+\newblock In \emph{Advances in Neural Information Processing Systems 30
+  (NeurIPS)}, pages 4765--4774, 2017.
+
+\bibitem[Maria et~al.(2014)Maria, Boissonnat, Glisse, and Yvinec]{Maria2014}
+Cl{\'{e}}ment Maria, Jean-Daniel Boissonnat, Marc Glisse, and Mariette Yvinec.
+\newblock The {GUDHI} library: Simplicial complexes and persistent homology.
+\newblock In \emph{International Congress on Mathematical Software ({ICMS})},
+  pages 167--174. Springer, 2014.
+\newblock \doi{10.1007/978-3-662-44199-2\_28}.
+
+\bibitem[Matjasec et~al.(2025)Matjasec, Simidjievski, and Jamnik]{Matjasec2025}
+Urska Matjasec, Nikola Simidjievski, and Mateja Jamnik.
+\newblock {RO-FIGS:} efficient and expressive tree-based ensembles for tabular
+  data.
+\newblock \emph{CoRR}, abs/2504.06927, 2025.
+\newblock \doi{10.48550/arXiv.2504.06927}.
+
+\bibitem[Nori et~al.(2019)Nori, Jenkins, Koch, and Caruana]{Nori2019}
+Harsha Nori, Samuel Jenkins, Paul Koch, and Rich Caruana.
+\newblock {InterpretML}: A unified framework for machine learning
+  interpretability.
+\newblock \emph{CoRR}, abs/1909.09223, 2019.
+
+\bibitem[Rudin(2019)]{Rudin2019}
+Cynthia Rudin.
+\newblock Stop explaining black box machine learning models for high stakes
+  decisions and use interpretable models instead.
+\newblock \emph{Nature Machine Intelligence}, 1\penalty0 (5):\penalty0
+  206--215, 2019.
+\newblock \doi{10.1038/s42256-019-0048-x}.
+
+\bibitem[Tan et~al.(2022)Tan, Singh, Nasseri, Agarwal, and Yu]{Tan2022}
+Yan~Shuo Tan, Chandan Singh, Keyan Nasseri, Abhineet Agarwal, and Bin Yu.
+\newblock Fast interpretable greedy-tree sums ({FIGS}).
+\newblock \emph{CoRR}, abs/2201.11931, 2022.
+
+\bibitem[Tsang et~al.(2018)Tsang, Cheng, and Liu]{Tsang2018}
+Michael Tsang, Dehua Cheng, and Yan Liu.
+\newblock Detecting statistical interactions from neural network weights.
+\newblock In \emph{6th International Conference on Learning Representations,
+  {ICLR} 2018, Vancouver, BC, Canada, April 30 - May 3, 2018, Conference Track
+  Proceedings}. OpenReview.net, 2018.
+
+\bibitem[Zomorodian and Carlsson(2005)]{Zomorodian2005}
+Afra Zomorodian and Gunnar~E. Carlsson.
+\newblock Computing persistent homology.
+\newblock \emph{Discrete and Computational Geometry}, 33\penalty0 (2):\penalty0
+  249--274, 2005.
+\newblock \doi{10.1007/s00454-004-1146-y}.
+
+\end{thebibliography}
